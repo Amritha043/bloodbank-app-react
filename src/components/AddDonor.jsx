@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const AddDonor = () => {
     const [input,changeInput]=useState(
@@ -36,6 +37,7 @@ const readValue = () => {
   
   return (
     <div>
+        <NavigationBar/>
          <div className="container">
            <h2 className="heading">
     <i className="bi bi-heart-pulse-fill me-2"></i>
@@ -73,19 +75,19 @@ const readValue = () => {
                             
 
                         
-                        <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+                        <div className="col col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
                              <label htmlFor="" className="form-label text-light"><b>Phone</b></label>
                             <input type="tel" className="form-control" name="phone" value={input.phone} placeholder="Enter Phone" onChange={inputHandler} required/>
                         </div>
-                         <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+                         <div className="col col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
                              <label htmlFor="" className="form-label text-light"><b>Email</b></label>
                             <input type="email" className="form-control" name="email" value={input.email} placeholder="Enter Email" onChange={inputHandler}/>
                         </div>
-                        <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+                        <div className="col col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
                              <label htmlFor="" className="form-label text-light"><b>City</b></label>
                             <input type="text" className="form-control" name="city" value={input.city} placeholder="Enter City" onChange={inputHandler} required/>
                         </div>
-                        <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+                        <div className="col col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
                              <label htmlFor="" className="form-label text-light"><b>weight</b></label>
                             <input type="number" className="form-control" name="weight_kg" value={input.weight_kg} placeholder="Enter weight" onChange={inputHandler} required/>
                         </div>

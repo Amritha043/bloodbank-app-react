@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const ViewDonor = () => {
      const [data,changeData]=useState([])
@@ -17,6 +18,7 @@ const ViewDonor = () => {
     )
   return (
     <div>
+        <NavigationBar/>
          <div className="container mt-5">
     <h2 className="heading text-center mb-4">
         All Donors

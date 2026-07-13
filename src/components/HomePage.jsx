@@ -1,8 +1,11 @@
 import React from 'react'
+import NavigationBar from './NavigationBar'
+import { Link } from 'react-router-dom'
 
 const HomePage = () => {
   return (
     <div>
+      <NavigationBar/>
         <div className="container-fluid home-bg">
       <div className="row justify-content-center align-items-center vh-100">
 
@@ -25,9 +28,9 @@ const HomePage = () => {
             </p>
 
             <div className="mt-4">
-              <button className="btn btn-danger btn-lg me-3">
+              <Link to="/add"><button className="btn btn-danger btn-lg me-3">
                 Get Started
-              </button>
+              </button></Link>
 
               <button className="btn btn-outline-danger btn-lg">
                 Learn More
