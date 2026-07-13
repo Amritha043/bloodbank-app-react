@@ -22,9 +22,7 @@ const HomePage = () => {
             </h1>
 
             <p className="lead text-secondary mt-4">
-              Manage student registrations, search records, update
-              information, and streamline placement activities
-              through a simple and user-friendly interface.
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis sunt architecto cupiditate vitae id modi odio omnis est aut accusamus quia beatae perspiciatis provident consequatur quasi ipsum, dolorum deleniti atque.
             </p>
 
             <div className="mt-4">
