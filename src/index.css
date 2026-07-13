@@ -1,5 +1,5 @@
 body{
-    background: linear-gradient(135deg,#8B0000,#C62828,#EF5350);
+    background: linear-gradient(135deg,#EF5350,#ffffff,#EF5350);
     min-height: 100vh;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -74,4 +74,7 @@ input::placeholder{
     .heading{
         font-size:28px;
     }
+}
+.nav-link{
+    background-color: #ffffff;
 }
